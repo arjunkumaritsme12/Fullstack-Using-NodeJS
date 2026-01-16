@@ -1,0 +1,138 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signup</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#667eea,#764ba2);
+}
+.container{
+width:360px;
+background:#fff;
+padding:30px;
+border-radius:12px;
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+.container h2{
+text-align:center;
+margin-bottom:20px;
+font-weight:600;
+}
+.field{
+margin-bottom:15px;
+}
+.field input{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+outline:none;
+transition:.3s;
+}
+.field input:focus{
+border-color:#667eea;
+}
+.password-box{
+position:relative;
+}
+.password-box span{
+position:absolute;
+right:12px;
+top:50%;
+transform:translateY(-50%);
+cursor:pointer;
+font-size:14px;
+color:#667eea;
+}
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#667eea;
+color:#fff;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+button:hover{
+background:#5a6be0;
+}
+.msg{
+margin-top:12px;
+text-align:center;
+font-size:14px;
+}
+.success{color:green}
+.error{color:red}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h2>Create Account</h2>
+
+<div class="field">
+<input type="text" id="name" placeholder="Full Name">
+</div>
+
+<div class="field">
+<input type="email" id="email" placeholder="Email">
+</div>
+
+<div class="field password-box">
+<input type="password" id="password" placeholder="Password">
+<span onclick="toggle()">Show</span>
+</div>
+
+<button onclick="signup()">Sign Up</button>
+
+<div class="msg" id="msg"></div>
+</div>
+
+<script>
+function toggle(){
+let p=document.getElementById("password")
+p.type=p.type==="password"?"text":"password"
+}
+function signup(){
+let n=name.value,e=email.value,p=password.value,m=msg
+if(!n||!e||p.length<6){
+m.innerText="Please fill all fields correctly"
+m.className="msg error"
+return
+}
+m.innerText="Signup Successful 🎉"
+m.className="msg success"
+}
+</script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+</head>
+<body>
+    <form action="/abcd" method="get"> <!-- or method="post" -->
+        <input type="text", placeholder="username", name="x">
+        <br>
+        <input type="text", placeholder="password", name="y">
+        <br>
+        <button> Submit </button>
+    </form>
+</body>
+</html>
