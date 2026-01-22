@@ -10,4 +10,5 @@
 - Template Engine
 - Get & Post Request
 - Serving Static Files
+- RestFul API
 - Authentication (upcoming)
