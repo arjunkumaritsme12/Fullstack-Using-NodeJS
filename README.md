@@ -9,4 +9,5 @@
 - ExpressIntro
 - Template Engine
 - Get & Post Request
+- Serving Static Files
 - Authentication (upcoming)
